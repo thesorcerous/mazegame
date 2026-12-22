@@ -10,3 +10,12 @@ Pick a story (duck to her ducklings, fish to its dinner, van delivering a parcel
 - Solved mazes add to a star tally (kept in the browser only)
 
 It's a single self-contained `index.html` — open it in a browser, or serve it with GitHub Pages (Settings → Pages → deploy from branch `main`, folder `/`).
+
+## Add it to the home screen
+
+Once Pages is on, open the game's link in the browser, then:
+
+- **iPhone/iPad (Safari):** Share → **Add to Home Screen**
+- **Android (Chrome):** ⋮ menu → **Add to Home screen** / **Install app**
+
+It then opens full screen from its own icon, and keeps working offline after the first visit.
